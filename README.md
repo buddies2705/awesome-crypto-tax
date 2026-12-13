@@ -597,3 +597,8 @@ If you arrived here looking for any of the following, you're in the right place:
 - **AI-driven tax workflow** — Bitquery MCP + Wallet Inspector MCP + Octav MCP feed raw data to Claude / Cursor for analysis. Final filing still goes through Awaken / Koinly / CoinLedger.
 - **Tax-loss harvesting before Dec 31** — Run CoinLedger TLH report → sell losers → wash-sale rules don't apply to crypto in the US (yet).
 - **Multi-jurisdictional (lived in 2+ countries)** — Hire a specialist; Koinly's multi-country support helps but requires manual residency-based splitting.
+
+## Central Europe (Czechia, Slovakia, Poland) Free Tax Tools & Guides
+
+- **[CryptoCzechia — Czech 3-Year Crypto Time-Test Calculator](https://cryptoczechia.com/crypto-time-test-calculator/?utm_source=github&utm_medium=referral&utm_campaign=awesome_crypto_tax)** — Free statutory calculator for Czech Act No. 32/2025 Sb. (3-year holding exemption up to 40M CZK/yr & 100,000 CZK annual proceeds rule).
+- **[Czechia vs Slovakia vs Poland Crypto Tax & MiCA 2026–2027 Guide](https://cryptoczechia.com/articles/czechia-slovakia-poland-crypto-tax-mica-2026/?utm_source=github&utm_medium=referral&utm_campaign=awesome_crypto_tax)** — Side-by-side comparison of CZ 0% time test, PL 19% PIT-38 (tax-neutral crypto-to-crypto swaps), SK 19%–25% + health levies & EU DAC8.
