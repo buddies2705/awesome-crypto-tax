@@ -316,6 +316,7 @@ For DAOs, funds, treasury teams, exchanges, and on-chain businesses with audit /
 | 🆓 **CryptFolio** | Open-source portfolio + tax helper | Limited support | 🟢 Live | [cryptfolio.com](https://cryptfolio.com) |
 | 🆓 **BittyTax** | Open-source UK CGT calculator | UK-only | 🟢 Live | [GitHub — BittyTax](https://github.com/BittyTax/BittyTax) |
 | 🆓 **CoinTaxes (Python)** | Open-source script for FIFO/LIFO | Self-host | 🟢 Live | [GitHub — coin-taxes](https://github.com/topics/crypto-tax) |
+| 🆓 🆕 **1099DACalc** | Browser-local 2026 Form 1099-DA reconciler | Local Coinbase/Kraken/Robinhood CSV → IRS Form 8949 Box H/K FIFO vs. HIFO (0 bytes uploaded) | 🟢 Live | [1099dacalc.edgesites.workers.dev](https://1099dacalc.edgesites.workers.dev/) |
 
 ---
 
